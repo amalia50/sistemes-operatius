@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+<meta charset="UTF-8">
+<title>Els sistemes operatius</title>
+
+<style>
+
+body {
+    font-family: Arial;
+    background-color: #eef2f7;
+    margin: 0;
+    color: #333;
+}
+
+header {
+    background-color: #24476b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background-color: #18334e;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+section {
+    background-color: white;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+h2 {
+    color: #24476b;
+}
+
+.caixa {
+    background-color: #dceafa;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+footer {
+    background-color: #24476b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ELS SISTEMES OPERATIUS</h1>
+<p>Treball d'informàtica</p>
+</header>
+
+<nav>
+<a href="#definicio">Definició</a>
+<a href="#capes">Esquema de capes</a>
+<a href="#linux">Famílies Linux</a>
+</nav>
+
+<section id="definicio">
+
+<h2>1. Què és un sistema operatiu?</h2>
+
+<p>
+Un sistema operatiu (SO) és el programari principal
+d'un ordinador o dispositiu electrònic. S'encarrega
+de gestionar el maquinari i permet que funcionen
+els programes i les aplicacions.
+</p>
+
+<h3>Posició del sistema operatiu</h3>
+
+<div class="caixa">
+<strong>USUARI</strong>
+</div>
+
+<div class="caixa">
+<strong>APLICACIONS</strong>
+<p>Chrome, videojocs, editors de text...</p>
+</div>
+
+<div class="caixa">
+<strong>SISTEMA OPERATIU</strong>
+<p>Windows, Linux, macOS...</p>
+</div>
+
+<div class="caixa">
+<strong>MAQUINARI</strong>
+<p>Processador, memòria RAM, disc dur, teclat...</p>
+</div>
+
+<p>
+El sistema operatiu és l'intermediari entre
+l'usuari, les aplicacions i el maquinari.
+</p>
+
+<h3>Funcions principals</h3>
+
+<ul>
+<li>Gestionar els processos.</li>
+<li>Administrar la memòria RAM.</li>
+<li>Organitzar els fitxers i les carpetes.</li>
+<li>Controlar els dispositius.</li>
+<li>Gestionar els usuaris i la seguretat.</li>
+<li>Proporcionar una interfície d'usuari.</li>
+</ul>
+
+</section>
+
+<section id="capes">
+
+<h2>2. Esquema de capes (la ceba)</h2>
+
+<p>
+Un sistema operatiu es pot representar mitjançant
+diferents capes. Cada capa té una funció i es
+comunica amb les altres.
+</p>
+
+<div class="caixa" style="background-color:#f8d7da;">
+<strong>USUARI</strong>
+</div>
+
+<div class="caixa" style="background-color:#fce5cd;">
+<strong>APLICACIONS</strong>
+<p>Programes que utilitza l'usuari.</p>
+</div>
+
+<div class="caixa" style="background-color:#fff2cc;">
+<strong>INTERFÍCIE I SERVEIS</strong>
+<p>Escriptori, finestres i ordres.</p>
+</div>
+
+<div class="caixa" style="background-color:#d9ead3;">
+<strong>NUCLI (KERNEL)</strong>
+<p>Gestiona els recursos de l'ordinador.</p>
+</div>
+
+<div class="caixa" style="background-color:#cfe2f3;">
+<strong>MAQUINARI</strong>
+<p>Processador, memòria, discs i perifèrics.</p>
+</div>
+
+</section>
+
+<section id="linux">
+
+<h2>3. Famílies de Linux</h2>
+
+<p>
+Linux és un sistema operatiu lliure i de codi obert.
+Existeixen diferents distribucions que es poden
+agrupar en diverses famílies.
+</p>
+
+<h3>Principals famílies</h3>
+
+<div class="caixa">
+<strong>DEBIAN</strong>
+<p>Debian, Ubuntu, Linux Mint.</p>
+</div>
+
+<div class="caixa">
+<strong>RED HAT</strong>
+<p>Red Hat Enterprise Linux, Fedora, CentOS.</p>
+</div>
+
+<div class="caixa">
+<strong>SLACKWARE</strong>
+<p>Slackware i altres distribucions derivades.</p>
+</div>
+
+<div class="caixa">
+<strong>ARCH LINUX</strong>
+<p>Arch Linux i Manjaro.</p>
+</div>
+
+<div class="caixa">
+<strong>SUSE</strong>
+<p>openSUSE i SUSE Linux Enterprise.</p>
+</div>
+
+</section>
+
+<footer>
+<p>Treball d'informàtica - Sistemes operatius</p>
+</footer>
+
+</body>
+</html>
