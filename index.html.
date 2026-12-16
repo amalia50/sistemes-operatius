@@ -1,160 +1,259 @@
+Jj
+Amalia Galán Ribes<myryamgari@gmail.com>
+GALÁN RIBES, MIRIAM AMALIA
+
 <!DOCTYPE html>
+
 <html lang="ca">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sistemes Operatius</title>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background-color: #f0f4f8;
-            color: #333;
-        }
+<meta charset="UTF-8">
 
-        header {
-            background-color: #243b55;
-            color: white;
-            text-align: center;
-            padding: 35px;
-        }
+<title>Sistemes operatius</title>
 
-        nav {
-            background-color: #141e30;
-            padding: 15px;
-            text-align: center;
-        }
+<style>
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-            font-weight: bold;
-        }
+body {
 
-        nav a:hover {
-            color: #58c7fa;
-        }
+  font-family: Arial, sans-serif;
 
-        section {
-            background: white;
-            margin: 25px auto;
-            padding: 25px;
-            max-width: 900px;
-            border-radius: 12px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
-        }
+  background: #f1f5eb;
 
-        h2 {
-            color: #243b55;
-        }
+  color: #26351f;
 
-        .sistema {
-            background-color: #e8f1fa;
-            padding: 15px;
-            margin: 15px 0;
-            border-radius: 8px;
-        }
+  margin: 0;
 
-        footer {
-            background-color: #243b55;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-    </style>
+  line-height: 1.6;
+
+}
+
+header {
+
+  background: #40552b;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 35px;
+
+}
+
+nav {
+
+  background: white;
+
+  padding: 15px;
+
+  text-align: center;
+
+}
+
+nav a {
+
+  color: #40552b;
+
+  margin: 12px;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+}
+
+section {
+
+  background: white;
+
+  margin: 25px auto;
+
+  padding: 25px;
+
+  max-width: 850px;
+
+  border-radius: 12px;
+
+}
+
+h2 { color: #40552b; }
+
+.capa {
+
+  padding: 12px;
+
+  margin: 8px auto;
+
+  text-align: center;
+
+  border-radius: 10px;
+
+  font-weight: bold;
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 20px;
+
+}
+
+</style>
+
 </head>
 
 <body>
 
-    <header>
-        <h1>ELS SISTEMES OPERATIUS</h1>
-        <p>Descobreix què són i quins tipus existeixen</p>
-    </header>
+<header>
 
-    <nav>
-        <a href="#inici">Inici</a>
-        <a href="#que-son">Què són?</a>
-        <a href="#tipus">Tipus</a>
-        <a href="#funcions">Funcions</a>
-    </nav>
+<h1>Sistemes operatius</h1>
 
-    <section id="inici">
-        <h2>Benvinguts!</h2>
-        <p>
-            En aquesta pàgina aprendrem què són els sistemes operatius,
-            per a què serveixen i quins són els més coneguts.
-        </p>
-    </section>
+<p>Treball d'Informàtica - 2n de Batxillerat</p>
 
-    <section id="que-son">
-        <h2>Què és un sistema operatiu?</h2>
-        <p>
-            Un sistema operatiu és el programa principal d'un ordinador
-            o dispositiu. S'encarrega de controlar el maquinari i permet
-            que els usuaris puguen utilitzar les aplicacions.
-        </p>
-    </section>
+</header>
 
-    <section id="tipus">
-        <h2>Tipus de sistemes operatius</h2>
+<nav>
 
-        <div class="sistema">
-            <h3>Windows</h3>
-            <p>
-                És un sistema operatiu desenvolupat per Microsoft.
-                És molt utilitzat en ordinadors personals.
-            </p>
-        </div>
+<a href="#definicio">Definició</a>
 
-        <div class="sistema">
-            <h3>Linux</h3>
-            <p>
-                És un sistema operatiu lliure i de codi obert.
-                És molt utilitzat en servidors i ordinadors.
-            </p>
-        </div>
+<a href="#capes">La ceba</a>
 
-        <div class="sistema">
-            <h3>macOS</h3>
-            <p>
-                És el sistema operatiu dels ordinadors Mac
-                d'Apple.
-            </p>
-        </div>
+<a href="#linux">Linux</a>
 
-        <div class="sistema">
-            <h3>Android</h3>
-            <p>
-                És un sistema operatiu utilitzat principalment
-                en telèfons mòbils i tauletes.
-            </p>
-        </div>
+</nav>
 
-        <div class="sistema">
-            <h3>iOS</h3>
-            <p>
-                És el sistema operatiu dels telèfons iPhone
-                d'Apple.
-            </p>
-        </div>
-    </section>
+<section id="definicio">
 
-    <section id="funcions">
-        <h2>Funcions principals</h2>
-        <ul>
-            <li>Gestionar la memòria de l'ordinador.</li>
-            <li>Controlar els dispositius i perifèrics.</li>
-            <li>Executar programes i aplicacions.</li>
-            <li>Organitzar els fitxers i carpetes.</li>
-            <li>Permetre la comunicació entre l'usuari i l'ordinador.</li>
-        </ul>
-    </section>
+<h2>1. Què és un sistema operatiu?</h2>
 
-    <footer>
-        <p>Treball d'Informàtica - Sistemes Operatius</p>
-    </footer>
+<p>Un sistema operatiu (SO) és el programari principal d'un ordinador o dispositiu electrònic. Gestiona el maquinari i proporciona serveis als programes d'aplicació. És l'intermediari entre l'usuari, les aplicacions i el maquinari.</p>
+
+<h3>Funcions principals</h3>
+
+<ul>
+
+<li><b>Gestió de processos:</b> decideix quins programes s'executen i quan.</li>
+
+<li><b>Gestió de memòria:</b> assigna i allibera memòria RAM.</li>
+
+<li><b>Gestió de fitxers:</b> organitza les dades en fitxers i carpetes.</li>
+
+<li><b>Gestió de dispositius:</b> controla teclat, pantalla, discs i impressores.</li>
+
+<li><b>Seguretat:</b> controla usuaris, permisos i accessos.</li>
+
+<li><b>Interfície:</b> permet comunicar-se amb l'ordinador mitjançant finestres o ordres.</li>
+
+</ul>
+
+<h3>Exemples</h3>
+
+<ul>
+
+<li>Ordinadors: Windows, macOS i Linux.</li>
+
+<li>Mòbils: Android i iOS.</li>
+
+<li>Altres: sistemes incrustats i sistemes de temps real.</li>
+
+</ul>
+
+<h3>Per què és important?</h3>
+
+<p>Sense un sistema operatiu, cada programa hauria de comunicar-se directament amb el maquinari. El SO facilita aquesta comunicació, permet executar diverses aplicacions i ajuda a mantindre la seguretat.</p>
+
+</section>
+
+<section id="capes">
+
+<h2>2. Esquema de capes: la ceba</h2>
+
+<p>Les capes representen la relació entre l'usuari i els components físics de l'ordinador.</p>
+
+<div class="capa" style="background:#e8efd9;width:100%">USUARI</div>
+
+<div class="capa" style="background:#d8e5c4;width:90%">APLICACIONS</div>
+
+<div class="capa" style="background:#c5d8a8;width:80%">SISTEMA OPERATIU</div>
+
+<div class="capa" style="background:#a9c487;width:70%">CONTROLADORS</div>
+
+<div class="capa" style="background:#809d5d;color:white;width:60%">MAQUINARI</div>
+
+<p>L'usuari utilitza les aplicacions. Aquestes demanen serveis al sistema operatiu, que coordina els recursos del maquinari.</p>
+
+</section>
+
+<section id="linux">
+
+<h2>3. Famílies de Linux</h2>
+
+<p>Linux té moltes distribucions. Algunes comparteixen una mateixa base i altres es desenvolupen de manera independent.</p>
+
+<h3>Família Debian</h3>
+
+<ul>
+
+<li>Debian</li>
+
+<li>Ubuntu (basada en Debian)</li>
+
+<li>Linux Mint (basada principalment en Ubuntu)</li>
+
+<li>Kali Linux (basada en Debian)</li>
+
+</ul>
+
+<h3>Família Red Hat</h3>
+
+<ul>
+
+<li>Fedora</li>
+
+<li>Red Hat Enterprise Linux</li>
+
+<li>Rocky Linux</li>
+
+<li>AlmaLinux</li>
+
+</ul>
+
+<h3>Família SUSE</h3>
+
+<ul>
+
+<li>SUSE Linux Enterprise</li>
+
+<li>openSUSE Leap</li>
+
+<li>openSUSE Tumbleweed</li>
+
+</ul>
+
+<h3>Altres distribucions</h3>
+
+<ul>
+
+<li>Arch Linux</li>
+
+<li>Manjaro (basada en Arch Linux)</li>
+
+<li>Gentoo Linux</li>
+
+<li>Slackware Linux</li>
+
+</ul>
+
+</section>
+
+<footer>
+
+<p>Treball d'Informàtica · 2n de Batxillerat</p>
+
+</footer>
 
 </body>
+
 </html>
