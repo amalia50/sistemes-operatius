@@ -1,209 +1,160 @@
 <!DOCTYPE html>
 <html lang="ca">
-
 <head>
-<meta charset="UTF-8">
-<title>Els sistemes operatius</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemes Operatius</title>
 
-<style>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f0f4f8;
+            color: #333;
+        }
 
-body {
-    font-family: Arial;
-    background-color: #eef2f7;
-    margin: 0;
-    color: #333;
-}
+        header {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 35px;
+        }
 
-header {
-    background-color: #24476b;
-    color: white;
-    text-align: center;
-    padding: 25px;
-}
+        nav {
+            background-color: #141e30;
+            padding: 15px;
+            text-align: center;
+        }
 
-nav {
-    background-color: #18334e;
-    padding: 15px;
-    text-align: center;
-}
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 15px;
-    font-weight: bold;
-}
+        nav a:hover {
+            color: #58c7fa;
+        }
 
-section {
-    background-color: white;
-    margin: 25px;
-    padding: 25px;
-    border-radius: 12px;
-}
+        section {
+            background: white;
+            margin: 25px auto;
+            padding: 25px;
+            max-width: 900px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
 
-h2 {
-    color: #24476b;
-}
+        h2 {
+            color: #243b55;
+        }
 
-.caixa {
-    background-color: #dceafa;
-    padding: 15px;
-    margin: 10px;
-    border-radius: 8px;
-    text-align: center;
-}
+        .sistema {
+            background-color: #e8f1fa;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
 
-footer {
-    background-color: #24476b;
-    color: white;
-    text-align: center;
-    padding: 15px;
-}
-
-</style>
+        footer {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
 </head>
 
 <body>
 
-<header>
-<h1>ELS SISTEMES OPERATIUS</h1>
-<p>Treball d'informàtica</p>
-</header>
+    <header>
+        <h1>ELS SISTEMES OPERATIUS</h1>
+        <p>Descobreix què són i quins tipus existeixen</p>
+    </header>
 
-<nav>
-<a href="#definicio">Definició</a>
-<a href="#capes">Esquema de capes</a>
-<a href="#linux">Famílies Linux</a>
-</nav>
+    <nav>
+        <a href="#inici">Inici</a>
+        <a href="#que-son">Què són?</a>
+        <a href="#tipus">Tipus</a>
+        <a href="#funcions">Funcions</a>
+    </nav>
 
-<section id="definicio">
+    <section id="inici">
+        <h2>Benvinguts!</h2>
+        <p>
+            En aquesta pàgina aprendrem què són els sistemes operatius,
+            per a què serveixen i quins són els més coneguts.
+        </p>
+    </section>
 
-<h2>1. Què és un sistema operatiu?</h2>
+    <section id="que-son">
+        <h2>Què és un sistema operatiu?</h2>
+        <p>
+            Un sistema operatiu és el programa principal d'un ordinador
+            o dispositiu. S'encarrega de controlar el maquinari i permet
+            que els usuaris puguen utilitzar les aplicacions.
+        </p>
+    </section>
 
-<p>
-Un sistema operatiu (SO) és el programari principal
-d'un ordinador o dispositiu electrònic. S'encarrega
-de gestionar el maquinari i permet que funcionen
-els programes i les aplicacions.
-</p>
+    <section id="tipus">
+        <h2>Tipus de sistemes operatius</h2>
 
-<h3>Posició del sistema operatiu</h3>
+        <div class="sistema">
+            <h3>Windows</h3>
+            <p>
+                És un sistema operatiu desenvolupat per Microsoft.
+                És molt utilitzat en ordinadors personals.
+            </p>
+        </div>
 
-<div class="caixa">
-<strong>USUARI</strong>
-</div>
+        <div class="sistema">
+            <h3>Linux</h3>
+            <p>
+                És un sistema operatiu lliure i de codi obert.
+                És molt utilitzat en servidors i ordinadors.
+            </p>
+        </div>
 
-<div class="caixa">
-<strong>APLICACIONS</strong>
-<p>Chrome, videojocs, editors de text...</p>
-</div>
+        <div class="sistema">
+            <h3>macOS</h3>
+            <p>
+                És el sistema operatiu dels ordinadors Mac
+                d'Apple.
+            </p>
+        </div>
 
-<div class="caixa">
-<strong>SISTEMA OPERATIU</strong>
-<p>Windows, Linux, macOS...</p>
-</div>
+        <div class="sistema">
+            <h3>Android</h3>
+            <p>
+                És un sistema operatiu utilitzat principalment
+                en telèfons mòbils i tauletes.
+            </p>
+        </div>
 
-<div class="caixa">
-<strong>MAQUINARI</strong>
-<p>Processador, memòria RAM, disc dur, teclat...</p>
-</div>
+        <div class="sistema">
+            <h3>iOS</h3>
+            <p>
+                És el sistema operatiu dels telèfons iPhone
+                d'Apple.
+            </p>
+        </div>
+    </section>
 
-<p>
-El sistema operatiu és l'intermediari entre
-l'usuari, les aplicacions i el maquinari.
-</p>
+    <section id="funcions">
+        <h2>Funcions principals</h2>
+        <ul>
+            <li>Gestionar la memòria de l'ordinador.</li>
+            <li>Controlar els dispositius i perifèrics.</li>
+            <li>Executar programes i aplicacions.</li>
+            <li>Organitzar els fitxers i carpetes.</li>
+            <li>Permetre la comunicació entre l'usuari i l'ordinador.</li>
+        </ul>
+    </section>
 
-<h3>Funcions principals</h3>
-
-<ul>
-<li>Gestionar els processos.</li>
-<li>Administrar la memòria RAM.</li>
-<li>Organitzar els fitxers i les carpetes.</li>
-<li>Controlar els dispositius.</li>
-<li>Gestionar els usuaris i la seguretat.</li>
-<li>Proporcionar una interfície d'usuari.</li>
-</ul>
-
-</section>
-
-<section id="capes">
-
-<h2>2. Esquema de capes (la ceba)</h2>
-
-<p>
-Un sistema operatiu es pot representar mitjançant
-diferents capes. Cada capa té una funció i es
-comunica amb les altres.
-</p>
-
-<div class="caixa" style="background-color:#f8d7da;">
-<strong>USUARI</strong>
-</div>
-
-<div class="caixa" style="background-color:#fce5cd;">
-<strong>APLICACIONS</strong>
-<p>Programes que utilitza l'usuari.</p>
-</div>
-
-<div class="caixa" style="background-color:#fff2cc;">
-<strong>INTERFÍCIE I SERVEIS</strong>
-<p>Escriptori, finestres i ordres.</p>
-</div>
-
-<div class="caixa" style="background-color:#d9ead3;">
-<strong>NUCLI (KERNEL)</strong>
-<p>Gestiona els recursos de l'ordinador.</p>
-</div>
-
-<div class="caixa" style="background-color:#cfe2f3;">
-<strong>MAQUINARI</strong>
-<p>Processador, memòria, discs i perifèrics.</p>
-</div>
-
-</section>
-
-<section id="linux">
-
-<h2>3. Famílies de Linux</h2>
-
-<p>
-Linux és un sistema operatiu lliure i de codi obert.
-Existeixen diferents distribucions que es poden
-agrupar en diverses famílies.
-</p>
-
-<h3>Principals famílies</h3>
-
-<div class="caixa">
-<strong>DEBIAN</strong>
-<p>Debian, Ubuntu, Linux Mint.</p>
-</div>
-
-<div class="caixa">
-<strong>RED HAT</strong>
-<p>Red Hat Enterprise Linux, Fedora, CentOS.</p>
-</div>
-
-<div class="caixa">
-<strong>SLACKWARE</strong>
-<p>Slackware i altres distribucions derivades.</p>
-</div>
-
-<div class="caixa">
-<strong>ARCH LINUX</strong>
-<p>Arch Linux i Manjaro.</p>
-</div>
-
-<div class="caixa">
-<strong>SUSE</strong>
-<p>openSUSE i SUSE Linux Enterprise.</p>
-</div>
-
-</section>
-
-<footer>
-<p>Treball d'informàtica - Sistemes operatius</p>
-</footer>
+    <footer>
+        <p>Treball d'Informàtica - Sistemes Operatius</p>
+    </footer>
 
 </body>
 </html>
